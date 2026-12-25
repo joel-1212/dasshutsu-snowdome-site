@@ -21,6 +21,8 @@
   ul { padding-left: 20px; }
   a { color: var(--accent); }
   footer { text-align: center; font-size: 12px; color: var(--soft); margin-top: 32px; }
+  /* 英語（2026-12-24）: 店頭とアプリの英・韓・繁からは #en-privacy へ来る。日本語のプライバシーを直したら、ここも同じ日に直す */
+  #en { margin-top: 48px; font-family: -apple-system, "Segoe UI", sans-serif; } #en h1 { letter-spacing: normal; margin-bottom: 14px; }
 </style>
 </head>
 <body>
@@ -31,6 +33,7 @@
     <a href="#privacy">プライバシーポリシー</a>
     <a href="#terms">利用規約</a>
     <a href="#support">お問い合わせ</a>
+    <a href="#en" lang="en">English</a>
   </nav>
 
   <section id="about">
@@ -40,13 +43,13 @@
 
   <section id="privacy">
     <h2>プライバシーポリシー</h2>
-    <p>最終更新日: 2026年12月10日</p>
+    <p>最終更新日: 2026年12月24日</p>
 
     <h3>まとめ</h3>
-    <p><strong>スノードームから出たいは、氏名・メールアドレス・位置情報・連絡先などの個人を特定する情報を、開発者へ送りません。</strong>開発者が受け取るのは、下の「利用状況の集計」に書いた匿名の数と、「招待コードについて」に書いたコードの数だけです。iPhone 版では、ヒントの前の動画広告を Google AdMob が、「広告を消す」の購入を Apple と RevenueCat が扱います（下の「広告」「購入」）。</p>
+    <p><strong>スノードームから出たいは、氏名・メールアドレス・位置情報・連絡先などの個人を特定する情報を、開発者へ送りません。</strong>開発者が受け取るのは、下の「利用状況の集計」に書いた匿名の数と、「招待コードについて」に書いたものだけです。iPhone 版では、ヒントの前の動画広告を Google AdMob が、「広告を消す」の購入を Apple と RevenueCat が扱います（下の「広告」「購入」）。</p>
 
     <h3>端末に保存するもの</h3>
-    <p>どこまで進んだか（調べた所・持っている道具・解いた謎・使ったヒントの数）を、お使いの端末に保存します。iPhone 版では、端末の空き容量が少ないときに記録が消えないよう、同じ中身をアプリの設定の保存場所にも控えます（端末の外には送りません）。</p>
+    <p>どこまで進んだか（調べた所・持っている道具・解いた謎・使ったヒントの数）を、お使いの端末に保存します。下の「利用状況の集計」で一度だけ数えるものを二度数えないための印も、端末に保存します。iPhone 版では、端末の空き容量が少ないときに記録が消えないよう、同じ中身をアプリの設定の保存場所にも控えます（端末の外には送りません）。</p>
 
     <h3>アカウント</h3>
     <p>このアプリ独自のアカウント登録はありません。</p>
@@ -58,10 +61,10 @@
     <p>「広告を消す」（買い切り）の支払いは Apple が扱い、開発者はカード情報などを受け取りません。購入したかどうかの記録は、購入の確認と「購入を復元」のために RevenueCat（購入管理のサービス）が匿名の利用者IDとともに持ちます。氏名やメールアドレスは送りません。</p>
 
     <h3>利用状況の集計</h3>
-    <p>脱出した後に「このアプリをどこで知ったか」を1回だけお聞きします。選んだ項目（答えなかった場合はそのこと）、押した選択肢の表示位置（並びは端末ごとに入れ替えています）、回答までの秒数、アプリ名、端末の種類（iOS / Web）、アプリの版、日付のみを、運営者の集計用スプレッドシートに送信します。また、開いた日・初めて開いた日の翌日と7日後に開いたこと・ヒントを出した回数・ヒントの動画広告を見た回数・脱出したこと・遊び方を開いたこと・結果の絵を送ったか保存したこと・招待コードを入れたことを、端末の種類・版・日付だけで数えます。端末の識別子・氏名・メールアドレス・位置情報などの個人を特定する情報は送信しません。回答は任意です。集計はアプリの直し方と告知先を決める目的にのみ使い、第三者に提供しません。</p>
+    <p>脱出した後に「このアプリをどこで知ったか」を1回だけお聞きします。選んだ項目（答えなかった場合はそのこと）、押した選択肢の表示位置（並びは端末ごとに入れ替えています）、回答までの秒数、質問の様式の番号、アプリ名、端末の種類（iOS / Web）、アプリの版、日付のみを、運営者の集計用スプレッドシートに送信します。また、開いた日・初めて開いた日の翌日と7日後に開いたこと・ヒントを出した回数・ヒントの動画広告を最後まで見た・途中で閉じた・出せなかった回数・どのドームを始めたか・それが初めて開いた日の当日か、1〜6日後か、7日以上後か・最初の道具を手に入れたこと・ドームのどの仕掛けまで解けたか・どの仕掛けの前でヒントを見たか・脱出したこと・脱出の画面で「スマホ事件簿」の案内を表示した回数と押した回数・遊び方を開いたこと・結果の絵を送ったか保存したこと・招待コードを入れたこと・招待の文を送ったこと・評価のお願いを出したこと・「広告を消す」と「購入を復元」を押したこととその結果（買えた・やめた など。金額や支払いの情報は含みません）を、アプリ名・端末の種類・版・日付だけを付けて数えます。どのドームを始めたか・最初の道具・仕掛け・脱出は、同じ端末では1回だけ数えます。選んだ道具や入れた番号は送りません。端末の識別子・氏名・メールアドレス・位置情報などの個人を特定する情報は送信しません。回答は任意です。集計はアプリの直し方と告知先を決める目的にのみ使い、第三者に提供しません。</p>
 
     <h3>招待コードについて</h3>
-    <p>iPhone 版では、だれでも自分の6字の招待コードを持ちます。友だちからもらったコードは、ドームを1つ出た後に1回だけ入れられ、入れると、入れた人とコードの持ち主のふたりとも、ヒントの広告なしが3日つきます（持ち主は10人まで）。コードを入れたときは、そのコード・端末ごとの乱数（個人に結びつかず、端末の識別子でもありません）・日付・アプリ名だけを運営者の集計用スプレッドシートに送り、同じ端末が何度も入れることを防ぎます。持ち主の端末は1日1回、自分のコードを入れた人の数だけを聞きます。氏名・メールアドレス・連絡先・位置情報は送りません。コードを送る文は、あなたが選んだアプリ（メッセージなど）で送られ、運営者は宛先を受け取りません。</p>
+    <p>iPhone 版では、だれでも自分の6字の招待コードを持ちます。友だちからもらったコードは、ドームを1つ出た後に1回だけ入れられ、入れると、入れた人とコードの持ち主のふたりとも、ヒントの広告なしが3日つきます（持ち主は10人まで）。コードを入れたときは、そのコード・端末ごとの乱数（個人に結びつかず、端末の識別子でもありません）・日付・アプリ名だけを運営者の集計用スプレッドシートに送り、同じ端末が何度も入れることを防ぎます。iPhone 版は、開いた日に1日1回、自分のコードとアプリ名を送って、そのコードを入れた人の数だけを受け取ります（友だちを誘っていないときも聞きます。端末ごとの乱数は送りません）。氏名・メールアドレス・連絡先・位置情報は送りません。コードを送る文は、あなたが選んだアプリ（メッセージなど）で送られ、運営者は宛先を受け取りません。</p>
 
     <h3>解析</h3>
     <p>行動解析ツール（他社の解析サービス）は組み込んでいません。</p>
@@ -95,6 +98,52 @@
   </section>
 
   <footer>スノードームから出たい</footer>
+
+  <div id="en" lang="en">
+  <h1>Escape Game: Snow Globe</h1>
+  <nav><a href="#en-about">About</a><a href="#en-privacy">Privacy policy</a><a href="#en-terms">Terms of use</a><a href="#en-support">Support</a></nav>
+
+  <section id="en-about">
+    <h2>About</h2>
+    <p>You wake up in a small candy shop inside a snow globe. Search the place, find and use items, work out the numbers, and get out of the glass. You can stop any time and pick up where you left off. All shops, people and events are fictional.</p>
+  </section>
+
+  <section id="en-privacy">
+    <h2>Privacy policy</h2>
+    <p>Last updated: December 24, 2026</p>
+    <h3>Summary</h3>
+    <p><strong>This app does not send the developer your name, email address, location, contacts or any other information that identifies you.</strong> The developer receives only the anonymous counts listed under "Usage counts" and what is described under "Invite codes". In the iPhone version, the video ads shown before hints are handled by Google AdMob, and the "Remove ads" purchase is handled by Apple and RevenueCat.</p>
+    <h3>Stored on your device</h3>
+    <p>Your progress (places examined, items held, puzzles solved, hints used) is stored on your device, along with marks that keep us from counting the same thing twice. The iPhone version also keeps a copy in the app's settings storage so progress is not lost when space runs low. This copy does not leave your device.</p>
+    <h3>Accounts</h3>
+    <p>There is no account to create.</p>
+    <h3>Ads</h3>
+    <p>The iPhone version shows a video ad when you ask for a hint (Google AdMob). A hint you have already seen shows no ad. We request non-personalized ads and do not ask for permission to track you across other companies' apps and websites. To show ads, AdMob processes data such as device type, OS, approximate region, and records of ads shown and tapped. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google's policy</a>. If you buy "Remove ads", no ads are shown. The web version has no ads.</p>
+    <h3>Purchases</h3>
+    <p>Payment for "Remove ads" (a one-time purchase) is handled by Apple. The developer does not receive card details. RevenueCat, a purchase management service, keeps the purchase record with an anonymous user ID so the purchase can be confirmed and restored. Your name and email address are not sent.</p>
+    <h3>Usage counts</h3>
+    <p>After you escape, we ask once how you found the app. We send the choice you made (or that you skipped), its position on the screen (the order is shuffled per device), the seconds it took, the form version, the app name, the platform (iOS / Web), the app version and the date to a spreadsheet run by the developer. We also count the following, with only the app name, platform, version and date attached: days the app is opened; opening it on the day after and seven days after the first day; hints shown; hint video ads watched to the end, closed early or unavailable; which globe was started, and whether that was on the first day, 1 to 6 days after it, or 7 or more days after it; getting the first item; which puzzles in a globe were solved; which puzzle a hint was viewed at; escaping; times the link to our other app was shown and tapped on the escape screen; opening "How to play"; sharing or saving the result picture; entering an invite code; sending an invitation; asking for a rating; and tapping "Remove ads" or "Restore purchase" and the outcome (such as purchased or canceled; no price or payment details). Starting a globe, the first item, puzzles and escaping are counted once per device. The items you selected and the numbers you entered are not sent. Device identifiers, names, email addresses and locations are not sent. Answering is optional. The counts are used only to improve the app and decide where to announce it, and are not given to third parties.</p>
+    <h3>Invite codes</h3>
+    <p>In the iPhone version everyone has a 6-character invite code. After escaping one globe you can enter one code from a friend, once. Both of you then get ad-free hints for 3 days (up to 10 friends for the owner of the code). When a code is entered, we send only that code, a random value for the device (not linked to you and not a device identifier), the date and the app name to the developer's spreadsheet, to prevent repeated use on one device. On days you open the app, it sends your own code and the app name once a day and receives only the number of people who used the code, even if you have not invited anyone. Names, email addresses, contacts and locations are not sent. Invitations are sent through the app you choose, and the developer does not receive the recipient.</p>
+    <h3>Analytics</h3>
+    <p>No third-party analytics tools are included.</p>
+    <h3>Children</h3>
+    <p>We do not knowingly collect information from children under 13. The app is designed so that the developer does not collect information that identifies anyone.</p>
+  </section>
+
+  <section id="en-terms">
+    <h2>Terms of use</h2>
+    <p>Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Standard End User License Agreement</a> applies when you get the app from the App Store.</p>
+    <p>The app is free to play. The iPhone version offers "Remove ads", a one-time in-app purchase at the price shown on the App Store. After reinstalling, use "Restore purchase" in the menu.</p>
+    <p>These terms may be revised. Changes take effect when posted on this page.</p>
+  </section>
+
+  <section id="en-support">
+    <h2>Support</h2>
+    <p>For problems, requests or privacy questions: <a href="mailto:musicdnaofficial@gmail.com">musicdnaofficial@gmail.com</a></p>
+    <p>Replies may take a few days. You can write in English, Korean, Chinese or Japanese.</p>
+  </section>
+  </div>
 </main>
 </body>
 </html>
